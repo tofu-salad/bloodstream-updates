@@ -1,6 +1,6 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/tofu-salad/bloodstream-updates/releases/download/v0.3.5/Bloodstream-Setup-0.3.5.exe",
-  "sha256": "144c8a3b913bad412e4650dc1ef704bb1be007c9771fc4d07c54ea796af07f30",
-  "notes": "Bloodstream v0.3.5"
+  "version": "0.4.0",
+  "url": "https://github.com/tofu-salad/bloodstream-updates/releases/download/v0.4.0/Bloodstream-Setup-0.4.0.exe",
+  "sha256": "cc249a658efaba0cb28b090e4532c3b33c1eeb518fcba369777ef13652ec8556",
+  "notes": "Bloodstream v0.4.0"
 }
